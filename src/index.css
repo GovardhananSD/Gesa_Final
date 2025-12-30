@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 152 15% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 152 15% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 152 15% 20%;
+
+    --primary: 152 67% 31%;
+    --primary-foreground: 0 0% 100%;
+
+    --primary-light: 152 67% 45%;
+    --primary-dark: 152 67% 25%;
+
+    --secondary: 150 10% 96%;
+    --secondary-foreground: 152 67% 31%;
+
+    --muted: 150 10% 96%;
+    --muted-foreground: 152 15% 45%;
+
+    --accent: 152 67% 31%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 150 10% 90%;
+    --input: 150 10% 90%;
+    --ring: 152 67% 31%;
+
+    --radius: 0.5rem;
+
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 152 15% 10%;
+    --foreground: 0 0% 98%;
+
+    --card: 152 15% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 152 15% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 152 67% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --primary-light: 152 67% 55%;
+    --primary-dark: 152 67% 35%;
+
+    --secondary: 152 15% 20%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 152 15% 20%;
+    --muted-foreground: 150 10% 65%;
+
+    --accent: 152 67% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 152 15% 25%;
+    --input: 152 15% 25%;
+    --ring: 152 67% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
